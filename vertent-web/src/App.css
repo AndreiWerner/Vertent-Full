@@ -1,0 +1,47 @@
+/* Antes: max-width/margin auto/padding/text-align do template padrão
+   do Vite (pensado pra centralizar um cartão de demonstração). Esse
+   padding de 2rem, somado ao body centralizando o #root (ver
+   index.css), era a causa raiz do botão "Voltar" do Planta/Memorial
+   ficando cortado/fora da área visível no celular: o conteúdo (100vw
+   x 100vh + padding) ficava maior que a tela e era recentralizado,
+   empurrando a barra de topo para fora. O Vertent-Web é tela cheia,
+   então o #root só precisa preencher 100% da viewport. */
+#root {
+  height: 100%;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}

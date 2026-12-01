@@ -1,0 +1,30 @@
+# Dependências e builds
+node_modules/
+dist/
+dist-ssr/
+web-build/
+.expo/
+.vercel/
+android/
+ios/
+*.tsbuildinfo
+
+# Segredos -- nunca subir
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+*.p8
+*.p12
+*.key
+*.pem
+
+# Arquivos grandes
+*.zip
+
+# Sistema / editor
+.DS_Store
+Thumbs.db
+*.log
+.idea/
