@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vertent — Baixar o app</title>
+<meta name="description" content="Seu terreno em 3D, na palma da mão. Baixe o app Vertent para Android ou acesse pelo navegador no iPhone e no computador.">
+<meta name="theme-color" content="#12301f">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: confiante e simples, falando com produtor rural e topógrafo.
+   IDEA: uma planta topográfica viva — curvas de nível de fundo, o terreno saindo do papel para o celular.
+   PICTURE: celular com o terreno 3D, sobre curvas de nível desenhadas.
+   COLOUR/TYPE: verde-mata profundo, verde-folha de apoio, menta como destaque; Manrope nos títulos, Inter no texto.
+   LAYOUT: faixa escura do herói até o download, seções claras no meio, rodapé escuro. */
+:root{color-scheme:light dark;--mata:#12301f;--mata2:#1b4430;--folha:#2d7a4f;--menta:#95d5b2;--bg:light-dark(#f6f8f5,#0d1a13);--card:light-dark(#ffffff,#15261c);--ink:light-dark(#13201a,#e8f1eb);--muted:light-dark(#4a5d52,#a9bdb1);--line:light-dark(#dde6df,#25392d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Manrope,Inter,sans-serif;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(28px,3.4vw,42px)}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 max(5vw,18px)}
+.band{padding:clamp(56px,8vw,104px) 0}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 22px;border-radius:14px;font-weight:600;text-decoration:none;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-2px)}.btn:focus-visible{outline:3px solid var(--menta);outline-offset:3px}
+.btn svg{width:22px;height:22px;flex:none}
+.btn-main{background:var(--menta);color:#0b2416}.btn-main:hover{background:#b4e5c9}
+.btn-ghost{border:1.5px solid rgba(255,255,255,.35);color:#fff}.btn-ghost:hover{background:rgba(255,255,255,.08)}
+.phone{position:relative;width:100%;aspect-ratio:9/19;border-radius:38px;background:#0a1a10;padding:10px;box-shadow:0 30px 70px rgba(0,0,0,.35)}
+.phone img{width:100%;height:100%;object-fit:cover;object-position:top;border-radius:29px;display:block}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:10;background:rgba(18,48,31,.92);backdrop-filter:blur(10px);color:#fff}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px}
+.logo{display:flex;align-items:center;gap:10px;font:800 22px Manrope,sans-serif;text-decoration:none}
+.logo svg{width:30px;height:30px}
+.top nav{display:flex;gap:22px;align-items:center;font-size:15px}
+.top nav a{text-decoration:none;opacity:.85}.top nav a:hover{opacity:1}
+.top nav .btn{min-height:40px;padding:0 16px;font-size:14px}
+@media(max-width:820px){.top nav a:not(.btn){display:none}}
+</style>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#inicio" aria-label="Vertent, início">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 24 L12 9 L18 18 L22 13 L29 24 Z" fill="#95d5b2"/><path d="M3 24 L12 9 L18 18" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"/></svg>
+      Vertent
+    </a>
+    <nav aria-label="Seções">
+      <a href="#como-funciona">Como funciona</a>
+      <a href="#recursos">Recursos</a>
+      <a href="#video">Vídeo</a>
+      <a class="btn btn-main" href="#baixar">Baixar o app</a>
+    </nav>
+  </div>
+</header>
+
+<style>
+.hero{position:relative;background:var(--mata);color:#fff;overflow:hidden}
+.hero .contorno{position:absolute;inset:0;width:100%;height:100%;opacity:.5;pointer-events:none}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:56px;align-items:center;padding-top:clamp(48px,7vw,96px);padding-bottom:clamp(48px,7vw,96px)}
+.hero h1{font-size:clamp(38px,5.4vw,64px);letter-spacing:-.02em}
+.hero h1 span{color:var(--menta)}
+.hero .lead{font-size:clamp(17px,1.6vw,19px);color:rgba(255,255,255,.82);max-width:34em;margin:22px 0 32px}
+.acoes{display:flex;flex-wrap:wrap;gap:14px}
+.versao{margin-top:18px;font-size:14px;color:rgba(255,255,255,.65)}
+.hero-pic{position:relative;justify-self:center;width:min(300px,100%)}
+.hero-pic .phone{aspect-ratio:386/591}
+.hero-pic .tag{position:absolute;left:-64px;top:30%;background:#fff;color:#13201a;border-radius:16px;padding:12px 16px;box-shadow:0 16px 40px rgba(0,0,0,.3);font-size:14px;line-height:1.35}
+.hero-pic .tag b{display:block;font:800 20px Manrope,sans-serif;color:var(--folha)}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}.hero-pic{width:min(280px,80%)}.hero-pic .tag{left:-16px}}
+</style>
+<section class="hero" id="inicio">
+  <svg class="contorno" viewBox="0 0 1200 700" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <g fill="none" stroke="#95d5b2" stroke-opacity=".18" stroke-width="1.4">
+      <ellipse cx="930" cy="360" rx="120" ry="80"/><ellipse cx="930" cy="360" rx="210" ry="150"/><ellipse cx="930" cy="360" rx="300" ry="215"/>
+      <ellipse cx="930" cy="360" rx="395" ry="285"/><ellipse cx="930" cy="360" rx="495" ry="355"/><ellipse cx="930" cy="360" rx="600" ry="430"/>
+      <ellipse cx="930" cy="360" rx="710" ry="505"/><ellipse cx="930" cy="360" rx="830" ry="585"/>
+    </g>
+  </svg>
+  <div class="wrap">
+    <div>
+      <h1>Seu terreno em 3D, <span>na palma da mão.</span></h1>
+      <p class="lead">O Vertent transforma o levantamento topográfico — que hoje chega em papel — no terreno da sua propriedade em 3D, com planta, memorial e informações agrícolas em um só lugar.</p>
+      <div class="acoes">
+        <a class="btn btn-main js-apk" href="https://github.com/AndreiWerner/Vertent-Full/releases/latest/download/vertent.apk">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
+          Baixar para Android
+        </a>
+        <a class="btn btn-ghost" href="https://vertent-web-vf54.vercel.app/">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a14 14 0 0 1 0 18a14 14 0 0 1 0-18"/></svg>
+          iPhone e computador
+        </a>
+      </div>
+      <p class="versao js-versao">Gratuito · Android 8 ou superior · iPhone e computador pelo navegador</p>
+    </div>
+    <div class="hero-pic">
+      <div class="phone"><img src="assets/terreno.jpg" alt="Tela do app Vertent mostrando o terreno em 3D com área, perímetro e cotas"></div>
+      <div class="tag"><b>6,27 ha</b>área calculada do<br>memorial descritivo</div>
+    </div>
+  </div>
+</section>
+
+<style>
+.problema{background:var(--card);border-bottom:1px solid var(--line)}
+.problema .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center}
+.problema p{color:var(--muted);font-size:17px;margin:16px 0 0}
+.vs{display:grid;gap:12px}
+.vs div{display:grid;grid-template-columns:130px minmax(0,1fr) minmax(0,1fr);gap:12px;align-items:center;padding:14px 18px;border-radius:14px;background:var(--bg);font-size:15px}
+.vs .h{background:none;padding-block:0;font-weight:600;font-size:13px;color:var(--muted)}
+.vs b{font-weight:600}.vs .p{color:var(--muted)}.vs .v{color:var(--folha);font-weight:600}
+:root[data-theme=dark] .vs .v{color:var(--menta)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .vs .v{color:var(--menta)}}
+@media(max-width:860px){.problema .wrap{grid-template-columns:1fr}.vs div{grid-template-columns:1fr 1fr}.vs div b{grid-column:1/-1}.vs .h b{display:none}}
+</style>
+<section class="band problema">
+  <div class="wrap">
+    <div>
+      <h2>Do papel ao 3D.</h2>
+      <p>Quando um imóvel rural é medido, o dono recebe uma planta e um memorial cheios de coordenadas, azimutes e termos técnicos. São documentos difíceis de entender, fáceis de perder e que ficam presos a quem guarda a pasta. Com o Vertent, qualquer pessoa entende a própria terra — sem precisar ler uma planta técnica.</p>
+    </div>
+    <div class="vs" role="table" aria-label="Papel comparado ao Vertent">
+      <div class="h" role="row"><b role="columnheader"></b><span role="columnheader">No papel</span><span role="columnheader">Com o Vertent</span></div>
+      <div role="row"><b role="cell">Entender</b><span class="p" role="cell">Números e azimutes</span><span class="v" role="cell">Terreno real em 3D</span></div>
+      <div role="row"><b role="cell">Guardar</b><span class="p" role="cell">Pasta que se perde</span><span class="v" role="cell">Sempre no celular</span></div>
+      <div role="row"><b role="cell">Compartilhar</b><span class="p" role="cell">Cópia autenticada</span><span class="v" role="cell">Um acesso</span></div>
+      <div role="row"><b role="cell">Usar no campo</b><span class="p" role="cell">Não conecta a nada</span><span class="v" role="cell">Clima, solo e mercado</span></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.passos{list-style:none;padding:0;margin:40px 0 0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px;counter-reset:p}
+.passos li{position:relative;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px 18px;counter-increment:p}
+.passos li::before{content:counter(p);display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--folha);color:#fff;font:700 15px Manrope,sans-serif;margin-bottom:14px}
+.passos b{display:block;font:700 17px Manrope,sans-serif;margin-bottom:6px}
+.passos span{font-size:14px;color:var(--muted);line-height:1.5}
+.intro{color:var(--muted);font-size:17px;max-width:40em;margin:14px 0 0}
+@media(max-width:1000px){.passos{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:560px){.passos{grid-template-columns:1fr}}
+</style>
+<section class="band" id="como-funciona">
+  <div class="wrap">
+    <h2>Como funciona</h2>
+    <p class="intro">Do escritório do topógrafo ao celular do produtor, sem redigitar nada.</p>
+    <ol class="passos">
+      <li><b>Levantamento</b><span>O topógrafo mede o imóvel e desenha em CAD (DWG).</span></li>
+      <li><b>Topo Textura</b><span>O desenho vira um terreno 3D com imagem de satélite.</span></li>
+      <li><b>IA</b><span>A imagem ganha nitidez, sem alterar coordenadas.</span></li>
+      <li><b>Modelo 3D</b><span>Um arquivo leve, com a localização exata do terreno.</span></li>
+      <li><b>Vertent Admin</b><span>O escritório cadastra o terreno, a planta e o memorial.</span></li>
+      <li><b>App</b><span>O produtor acessa com CPF e matrícula.</span></li>
+    </ol>
+  </div>
+</section>
+
+<style>
+.recursos{background:var(--card);border-block:1px solid var(--line)}
+.rec{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:44px}
+.rec article{display:grid;gap:18px;align-content:start}
+.rec .phone{width:min(230px,100%);justify-self:center;box-shadow:0 20px 44px rgba(0,0,0,.18)}
+.rec h3{font-size:21px}
+.rec p{margin:6px 0 0;color:var(--muted);font-size:15px}
+@media(max-width:860px){.rec{grid-template-columns:1fr;gap:48px}}
+</style>
+<section class="band recursos" id="recursos">
+  <div class="wrap">
+    <h2>Tudo da propriedade em um só lugar</h2>
+    <div class="rec">
+      <article>
+        <div class="phone"><img src="assets/propriedades.jpg" alt="Lista de propriedades com matrícula, área e perímetro" loading="lazy"></div>
+        <div><h3>Terreno e documentos</h3><p>O terreno em 3D com divisas e confrontantes, e a planta e o memorial abertos no próprio app.</p></div>
+      </article>
+      <article>
+        <div class="phone"><img src="assets/clima.jpg" alt="Previsão do tempo para a localização do terreno" loading="lazy"></div>
+        <div><h3>Clima da propriedade</h3><p>Previsão de temperatura e chuva calculada pela localização exata do terreno.</p></div>
+      </article>
+      <article>
+        <div class="phone"><img src="assets/agro.jpg" alt="Módulos do Vertent Agro: clima, café, culturas, solo, pecuária, mercado e análise" loading="lazy"></div>
+        <div><h3>Vertent Agro</h3><p>Culturas pelo zoneamento (ZARC), solo, pecuária, cotações do café e uma análise integrada.</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<style>
+.video video{display:block;width:100%;margin-top:32px;border-radius:20px;background:#000;aspect-ratio:16/9;box-shadow:0 24px 60px rgba(0,0,0,.2)}
+</style>
+<section class="band video" id="video">
+  <div class="wrap">
+    <h2>Veja o Vertent em 3 minutos</h2>
+    <video controls preload="none" poster="assets/poster.jpg">
+      <source src="assets/vertent-apresentacao.mp4" type="video/mp4">
+      Seu navegador não reproduz vídeos. <a href="assets/vertent-apresentacao.mp4">Baixe o vídeo</a>.
+    </video>
+  </div>
+</section>
+
+<style>
+.baixar{background:var(--mata);color:#fff}
+.baixar .intro{color:rgba(255,255,255,.75)}
+.opcoes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:40px}
+.opcao{background:var(--mata2);border-radius:22px;padding:clamp(22px,3vw,34px);display:grid;gap:18px;align-content:start}
+.opcao h3{font-size:24px;display:flex;align-items:center;gap:12px}
+.opcao h3 svg{width:30px;height:30px;color:var(--menta);flex:none}
+.opcao ol{margin:0;padding-left:20px;display:grid;gap:8px;color:rgba(255,255,255,.85);font-size:15px}
+.opcao .btn{justify-self:start}
+.opcao small{color:rgba(255,255,255,.6);font-size:13px}
+.atualiza{margin-top:22px;display:flex;gap:14px;align-items:flex-start;background:rgba(149,213,178,.1);border-radius:16px;padding:18px 20px;font-size:15px;color:rgba(255,255,255,.85)}
+.atualiza svg{width:24px;height:24px;flex:none;color:var(--menta);margin-top:2px}
+@media(max-width:860px){.opcoes{grid-template-columns:1fr}}
+</style>
+<section class="band baixar" id="baixar">
+  <div class="wrap">
+    <h2>Baixe o Vertent</h2>
+    <p class="intro">Gratuito, sem loja de aplicativos. No Android você instala o app; no iPhone e no computador, usa direto pelo navegador.</p>
+    <div class="opcoes">
+      <div class="opcao">
+        <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg>Android</h3>
+        <ol>
+          <li>Toque em <b>Baixar APK</b> e confirme o download.</li>
+          <li>Abra o arquivo baixado.</li>
+          <li>Se o celular pedir, permita <b>instalar apps desta fonte</b>.</li>
+          <li>Se aparecer o aviso do Play Protect, toque em <b>Instalar mesmo assim</b>.</li>
+        </ol>
+        <a class="btn btn-main js-apk" href="https://github.com/AndreiWerner/Vertent-Full/releases/latest/download/vertent.apk">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
+          Baixar APK
+        </a>
+        <small class="js-versao2">O aviso aparece porque o app é distribuído fora da Play Store.</small>
+      </div>
+      <div class="opcao">
+        <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg>iPhone e computador</h3>
+        <ol>
+          <li>Toque em <b>Abrir o Vertent</b> e entre com seu CPF e a matrícula do terreno.</li>
+          <li>No iPhone, para ter o ícone na tela: no Safari, toque em <b>Compartilhar</b>.</li>
+          <li>Escolha <b>Adicionar à Tela de Início</b> e confirme.</li>
+        </ol>
+        <a class="btn btn-main" href="https://vertent-web-vf54.vercel.app/">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
+          Abrir o Vertent
+        </a>
+        <small>Quer só conhecer? <a href="https://vertent-web-vf54.vercel.app/?demo=1">Veja a demonstração sem login</a>.</small>
+      </div>
+    </div>
+    <div class="atualiza">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-3-6.7L21 8"/><path d="M21 3v5h-5"/></svg>
+      <span><b>Atualizações automáticas.</b> O app baixa as novidades sozinho quando você abre. No navegador, você sempre usa a versão mais recente.</span>
+    </div>
+  </div>
+</section>
+
+<style>
+.novidades .box{margin-top:28px;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:clamp(20px,3vw,32px)}
+.novidades .meta{font-size:14px;color:var(--muted)}
+.novidades h3{font-size:22px;margin:4px 0 12px}
+.novidades .notas{white-space:pre-line;color:var(--ink);font-size:15px;margin:0}
+.novidades a{color:var(--folha);font-weight:600}
+</style>
+<section class="band novidades" id="novidades">
+  <div class="wrap">
+    <h2>Novidades</h2>
+    <div class="box">
+      <p class="meta js-nov-meta">Versão mais recente</p>
+      <h3 class="js-nov-titulo">Primeira versão do Vertent</h3>
+      <p class="notas js-nov-notas">Terreno em 3D, planta e memorial, e o módulo Agro com clima, culturas, solo, pecuária e mercado do café.</p>
+      <p><a href="https://github.com/AndreiWerner/Vertent-Full/releases">Ver todas as versões</a></p>
+    </div>
+  </div>
+</section>
+
+<style>
+.rodape{background:var(--mata);color:rgba(255,255,255,.75);font-size:14px}
+.rodape .wrap{display:flex;flex-wrap:wrap;gap:18px;justify-content:space-between;align-items:center;padding-block:32px}
+.rodape a{color:#fff}
+</style>
+<footer class="rodape">
+  <div class="wrap">
+    <span><b style="color:#fff">Vertent</b> — do levantamento topográfico às decisões no campo.</span>
+    <span><a href="https://github.com/AndreiWerner/Vertent-Full">Código no GitHub</a></span>
+  </div>
+</footer>
+
+<script>
+{
+  // Busca a última versão publicada no GitHub para mostrar o número, a data,
+  // as novidades e o link direto do APK. Sem internet ou sem versão publicada,
+  // o site continua com os textos e links padrão.
+  const API = 'https://api.github.com/repos/AndreiWerner/Vertent-Full/releases/latest';
+  const set = (sel, txt) => { const el = document.querySelector(sel); if (el) el.textContent = txt; };
+  fetch(API, { headers: { Accept: 'application/vnd.github+json' } })
+    .then(r => r.ok ? r.json() : null)
+    .then(rel => {
+      if (!rel) return;
+      const versao = String(rel.tag_name || rel.name || '');
+      const data = rel.published_at ? new Date(rel.published_at).toLocaleDateString('pt-BR') : '';
+      const apk = (rel.assets || []).find(a => /\.apk$/i.test(a.name || ''));
+      if (apk && /^https:\/\/github\.com\//.test(apk.browser_download_url)) {
+        document.querySelectorAll('.js-apk').forEach(a => { a.href = apk.browser_download_url; });
+      }
+      if (versao) {
+        set('.js-versao', 'Versão ' + versao + (data ? ' · atualizada em ' + data : '') + ' · Gratuito');
+        set('.js-nov-meta', 'Versão ' + versao + (data ? ' · ' + data : ''));
+      }
+      if (rel.name) set('.js-nov-titulo', String(rel.name));
+      if (rel.body) set('.js-nov-notas', String(rel.body).replace(/[#*`>]/g, '').trim());
+    })
+    .catch(() => {});
+}
+</script>
+</body>
+</html>
